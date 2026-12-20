@@ -1,2 +1,4 @@
 .envrc
 mise.local.toml
+
+**/.claude/settings.local.json
