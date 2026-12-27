@@ -10,9 +10,9 @@ if status is-interactive
 end
 
 # pnpm
-set -gx PNPM_HOME "{{ .chezmoi.homeDir}}/.local/share/pnpm"
-if not string match -q -- $PNPM_HOME $PATH
-  set -gx PATH "$PNPM_HOME" $PATH
+set -gx PNPM_HOME '/home/ufeindt/.local/share/pnpm'
+if test "$PATH[1]" != "$PNPM_HOME/bin"
+  set -gx PATH "$PNPM_HOME/bin" $PATH
 end
 # pnpm end
 
